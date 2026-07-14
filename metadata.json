@@ -1,0 +1,6 @@
+{
+  "name": "Free Fire Tournaments",
+  "description": "A comprehensive Free Fire tournament platform with dynamic knockout brackets, wallet system with cash-in/out, screenshot results submission, and a built-in Admin panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
